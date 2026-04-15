@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vani Ventures - Premium E-Commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        .product-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-shopping-bag text-2xl gradient-bg text-transparent bg-clip-text" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                    <span class="text-2xl font-bold gradient-bg text-transparent bg-clip-text" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Vani Ventures</span>
+                </div>
+
+                <!-- Menu Button for Mobile -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition font-medium">Home</a>
+                    <a href="#products" class="text-gray-700 hover:text-purple-600 transition font-medium">Products</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition font-medium">Contact</a>
+                    <button class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition">Cart <i class="fas fa-shopping-cart ml-2"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                        Discover Premium Products
+                    </h1>
+                    <p class="text-lg md:text-xl text-white/90">
+                        Explore our exclusive collection of high-quality products curated just for you. Experience shopping like never before with Vani Ventures.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-white text-pink-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition transform hover:scale-105">
+                            Shop Now
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-pink-600 transition">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=500&h=500&fit=crop" alt="Shopping" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Why Choose Vani Ventures?</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+                    <i class="fas fa-truck text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fast Delivery</h3>
+                    <p class="text-gray-600">Swift and reliable shipping to your doorstep</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+                    <i class="fas fa-shield-alt text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Secure Payment</h3>
+                    <p class="text-gray-600">100% secure transactions and data protection</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+                    <i class="fas fa-redo text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Easy Returns</h3>
+                    <p class="text-gray-600">Hassle-free returns within 30 days</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+                    <i class="fas fa-headset text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">24/7 Support</h3>
+                    <p class="text-gray-600">Dedicated customer service team available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Featured Products</h2>
+            <p class="text-center text-gray-600 mb-12">Check out our best-selling collection</p>
+            
+            <div class="grid md:grid-cols-4 sm:grid-cols-2 gap-6">
+                <!-- Product Card 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop" alt="Wireless Headphones" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Premium Wireless Headphones</h3>
+                        <p class="text-gray-600 text-sm mb-3">High-quality sound with noise cancellation</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">$199</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition text-sm">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop" alt="Smart Watch" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Smart Watch Elite</h3>
+                        <p class="text-gray-600 text-sm mb-3">Latest fitness tracking technology</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">$299</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition text-sm">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop" alt="Sunglasses" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Designer Sunglasses</h3>
+                        <p class="text-gray-600 text-sm mb-3">UV protection with stylish design</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">$149</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition text-sm">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=400&fit=crop" alt="Sneakers" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold mb-2">Premium Sneakers</h3>
+                        <p class="text-gray-600 text-sm mb-3">Comfortable and trendy footwear</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">$129</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition text-sm">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About/Article Section -->
+    <section id="about" class="py-16 md:py-24 bg-gradient-to-r from-purple-50 to-pink-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Our Story</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-center mb-16">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=400&fit=crop" alt="About Vani Ventures" class="rounded-lg shadow-lg">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-bold text-gray-800">About Vani Ventures</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Founded with a passion for quality and customer satisfaction, Vani Ventures has become a trusted name in e-commerce. We believe in bringing premium products at affordable prices with exceptional service.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Our mission is to make online shopping enjoyable and accessible to everyone. With a carefully curated selection of products and a dedicated team, we strive to exceed your expectations every single time.
+                    </p>
+                    <div class="flex space-x-6 pt-4">
+                        <div>
+                            <p class="text-3xl font-bold text-purple-600">50K+</p>
+                            <p class="text-gray-600">Happy Customers</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-purple-600">10K+</p>
+                            <p class="text-gray-600">Products</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-purple-600">4.9★</p>
+                            <p class="text-gray-600">Customer Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Articles -->
+            <h3 class="text-2xl font-bold text-center mb-8">Latest Articles</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400&h=250&fit=crop" alt="Article 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-purple-600 text-sm font-bold mb-2">LIFESTYLE</p>
+                        <h4 class="text-xl font-bold mb-3">Top 10 Fashion Trends 2024</h4>
+                        <p class="text-gray-600 mb-4">Discover the hottest fashion trends that are dominating the runways and streets this year.</p>
+                        <a href="#" class="text-purple-600 font-bold hover:text-purple-700 transition">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1516251193557-37f08b1f14e5?w=400&h=250&fit=crop" alt="Article 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-purple-600 text-sm font-bold mb-2">TECHNOLOGY</p>
+                        <h4 class="text-xl font-bold mb-3">Must-Have Tech Gadgets</h4>
+                        <p class="text-gray-600 mb-4">Explore the latest technology innovations that are changing the way we live and work.</p>
+                        <a href="#" class="text-purple-600 font-bold hover:text-purple-700 transition">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1573918471019-cc61aa5e0b49?w=400&h=250&fit=crop" alt="Article 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-purple-600 text-sm font-bold mb-2">WELLNESS</p>
+                        <h4 class="text-xl font-bold mb-3">Shopping Smart Guide</h4>
+                        <p class="text-gray-600 mb-4">Learn smart shopping tips and tricks to get the best deals and make informed purchases.</p>
+                        <a href="#" class="text-purple-600 font-bold hover:text-purple-700 transition">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="gradient-bg text-white py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Subscribe to Our Newsletter</h2>
+            <p class="text-white/90 text-lg mb-8">Get exclusive offers, latest products, and shopping tips delivered to your inbox.</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <input type="email" placeholder="Enter your email..." class="flex-1 px-6 py-3 rounded-lg text-gray-800 focus:outline-none">
+                <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Get in Touch</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-gray-50 p-8 rounded-lg text-center">
+                    <i class="fas fa-map-marker-alt text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Location</h3>
+                    <p class="text-gray-600">123 Shopping Street<br>New York, NY 10001</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg text-center">
+                    <i class="fas fa-phone text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Phone</h3>
+                    <p class="text-gray-600">+1 (555) 123-4567<br>Mon-Sat 10AM-6PM EST</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg text-center">
+                    <i class="fas fa-envelope text-4xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Email</h3>
+                    <p class="text-gray-600">support@vaniventures.com<br>info@vaniventures.com</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="max-w-2xl mx-auto bg-gray-50 p-8 rounded-lg">
+                <form class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name" class="px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-purple-600">
+                        <input type="email" placeholder="Your Email" class="px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-purple-600">
+                    </div>
+                    <input type="text" placeholder="Subject" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-purple-600">
+                    <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-purple-600"></textarea>
+                    <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg font-bold hover:bg-purple-700 transition">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- About Column -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Vani Ventures</h3>
+                    <p class="text-gray-400 mb-4">Your one-stop destination for premium products and exceptional shopping experience.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shop</a></li>
+                        <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Categories</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Electronics</a></li>
+                        <li><a href="#" class="hover:text-white transition">Fashion</a></li>
+                        <li><a href="#" class="hover:text-white transition">Home & Garden</a></li>
+                        <li><a href="#" class="hover:text-white transition">Sports</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Information</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-800 py-8">
+                <div class="flex flex-col md:flex-row justify-between items-center text-gray-400">
+                    <p>&copy; 2024 Vani Ventures. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <p>Secure Payments:</p>
+                        <i class="fab fa-cc-visa text-xl"></i>
+                        <i class="fab fa-cc-mastercard text-xl"></i>
+                        <i class="fab fa-cc-paypal text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
